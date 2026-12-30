@@ -1,0 +1,13 @@
+name: xbank
+
+services:
+  ms-customer:
+    build: .
+    restart: unless-stopped
+    environment:
+      SPRING_PROFILES_ACTIVE: prod
+
+networks:
+  default:
+    name: xbank_network
+    external: true

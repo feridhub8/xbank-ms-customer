@@ -1,0 +1,12 @@
+name: xbank
+
+services:
+  ms-customer-dev:
+    build: .
+    environment:
+      SPRING_PROFILES_ACTIVE: dev
+
+networks:
+  default:
+    name: xbank_network
+    external: true

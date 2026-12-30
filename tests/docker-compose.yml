@@ -1,0 +1,13 @@
+name: xbank
+
+services:
+  tests:
+    image: curlimages/curl:8.24.0
+    volumes:
+      - ./connection.sh:/tests/connection.sh:ro
+    entrypoint: ["sh", "/tests/connection.sh"]
+
+networks:
+  default:
+    name: xbank_network
+    external: true
